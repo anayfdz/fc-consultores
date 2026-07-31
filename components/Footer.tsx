@@ -5,7 +5,6 @@ export default function Footer() {
   return (
     <footer className="bg-navy-dark text-slate-400 pt-16 pb-12 border-t border-slate-950">
       <div className="container-content grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
-        {/* Brand column */}
         <div className="flex flex-col gap-4">
           <Link href="/" className="flex items-center gap-2">
             <span className="text-2xl font-extrabold text-white tracking-tight">
@@ -29,7 +28,6 @@ export default function Footer() {
           </div>
         </div>
 
-        {/* Services column */}
         <div>
           <h4 className="text-white font-bold text-sm uppercase tracking-wider mb-6">Servicios</h4>
           <ul className="flex flex-col gap-3 text-sm">
@@ -61,25 +59,24 @@ export default function Footer() {
           </ul>
         </div>
 
-        {/* Company Links column */}
         <div>
           <h4 className="text-white font-bold text-sm uppercase tracking-wider mb-6">Enlaces</h4>
           <ul className="flex flex-col gap-3 text-sm">
-            <li>
+            {/* <li>
               <Link href="/resultados" className="hover:text-accent transition-colors">
                 Resultados
               </Link>
-            </li>
-            <li>
+            </li> */}
+            {/* <li>
               <Link href="/consultores" className="hover:text-accent transition-colors">
                 Nuestros Consultores
               </Link>
-            </li>
-            <li>
+            </li> */}
+            {/* <li>
               <Link href="/contacto" className="hover:text-accent transition-colors">
                 Contacto
               </Link>
-            </li>
+            </li> */}
             <li>
               <Link href="/blog" className="hover:text-accent transition-colors">
                 Blog y Novedades
@@ -88,7 +85,6 @@ export default function Footer() {
           </ul>
         </div>
 
-        {/* Contact column */}
         <div>
           <h4 className="text-white font-bold text-sm uppercase tracking-wider mb-6">Contacto</h4>
           <ul className="flex flex-col gap-4 text-sm">
@@ -108,7 +104,6 @@ export default function Footer() {
         </div>
       </div>
 
-      {/* Copyright separator */}
       <div className="container-content pt-8 border-t border-slate-900/60 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-slate-500">
         <p>© {new Date().getFullYear()} FC Consultores – Gestión, Administración y Finanzas. Todos los derechos reservados.</p>
         <div className="flex gap-6">

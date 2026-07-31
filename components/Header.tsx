@@ -10,7 +10,6 @@ const serviciosLinks = [
   { label: "Asesoría Contable", href: "/servicios/asesoria-contable" },
   { label: "Auditoría Contable", href: "/servicios/auditoria-contable" },
   { label: "Gestión Empresarial", href: "/servicios/gestion-empresarial" },
-  { label: "Marcas y Patentes", href: "/servicios/marcas-patentes" },
 ];
 
 const blogLinks = [
@@ -25,7 +24,6 @@ export default function Header() {
   return (
     <header className="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-slate-200/60 shadow-sm transition-all duration-300">
       <div className="container-content flex items-center justify-between h-20">
-        {/* Logo */}
         <Link href="/" className="flex items-center gap-3 group">
           <div className="relative overflow-hidden transition-transform duration-300 group-hover:scale-105">
             <Image src="/logo-fc.svg" alt="Logo FC Consultores" width={0} height={0} className="h-11 w-auto" />
@@ -36,7 +34,6 @@ export default function Header() {
           </span>
         </Link>
 
-        {/* Desktop nav */}
         <nav className="hidden lg:flex items-center gap-8 text-navy font-semibold">
           <div
             className="relative"
@@ -64,12 +61,12 @@ export default function Header() {
             )}
           </div>
 
-          <Link href="/resultados" className="hover:text-accent transition-colors duration-200 py-2">
+          {/* <Link href="/resultados" className="hover:text-accent transition-colors duration-200 py-2">
             Resultados
-          </Link>
-          <Link href="/consultores" className="hover:text-accent transition-colors duration-200 py-2">
+          </Link> */}
+          {/* <Link href="/consultores" className="hover:text-accent transition-colors duration-200 py-2">
             Consultores
-          </Link>
+          </Link> */}
           <Link href="/contacto" className="hover:text-accent transition-colors duration-200 py-2">
             Contacto
           </Link>
@@ -101,7 +98,6 @@ export default function Header() {
           </div>
         </nav>
 
-        {/* Mobile toggle */}
         <button
           className="lg:hidden text-navy hover:text-accent transition-colors p-2"
           onClick={() => setMobileOpen((v) => !v)}
@@ -111,18 +107,17 @@ export default function Header() {
         </button>
       </div>
 
-      {/* Mobile nav */}
       {mobileOpen && (
         <nav className="lg:hidden border-t border-slate-100 bg-white/95 backdrop-blur-md px-6 py-5 flex flex-col gap-4 text-navy font-semibold animate-in slide-in-from-top duration-250">
           <Link href="/servicios" className="hover:text-accent py-1 border-b border-slate-50 transition-colors" onClick={() => setMobileOpen(false)}>
             Servicios
           </Link>
-          <Link href="/resultados" className="hover:text-accent py-1 border-b border-slate-50 transition-colors" onClick={() => setMobileOpen(false)}>
+          {/* <Link href="/resultados" className="hover:text-accent py-1 border-b border-slate-50 transition-colors" onClick={() => setMobileOpen(false)}>
             Resultados
           </Link>
           <Link href="/consultores" className="hover:text-accent py-1 border-b border-slate-50 transition-colors" onClick={() => setMobileOpen(false)}>
             Consultores
-          </Link>
+          </Link> */}
           <Link href="/contacto" className="hover:text-accent py-1 border-b border-slate-50 transition-colors" onClick={() => setMobileOpen(false)}>
             Contacto
           </Link>

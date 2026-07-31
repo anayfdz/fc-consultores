@@ -19,7 +19,6 @@ export default function AboutSection() {
             Buscamos darte un soporte completo de back office para que te dediques 100% al desarrollo y crecimiento de tu negocio, con la tranquilidad de que tus finanzas están en manos de expertos.
           </p>
 
-          {/* Highlights Grid */}
           <div className="grid sm:grid-cols-2 gap-6">
             <div className="flex gap-4">
               <div className="flex-shrink-0 h-10 w-10 bg-accent-light rounded-lg flex items-center justify-center text-accent border border-accent/10">
@@ -61,12 +60,11 @@ export default function AboutSection() {
         </div>
 
         <div className="relative w-full max-w-md mx-auto aspect-[4/5] rounded-2xl overflow-hidden shadow-2xl animate-in fade-in slide-in-from-right-6 duration-700">
-          {/* Decorative border accent */}
           <div className="absolute inset-0 border-[8px] border-white/80 rounded-2xl z-10 pointer-events-none" />
           <div className="absolute -inset-1 border border-accent/20 rounded-3xl pointer-events-none" />
           <Image
             src="/about-team.png"
-            alt="Equipo GAAF brindando consultoría financiera"
+            alt="Equipo FC brindando consultoría financiera"
             fill
             className="object-cover transition-transform duration-700 hover:scale-105"
           />
