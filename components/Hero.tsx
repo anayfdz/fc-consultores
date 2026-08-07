@@ -1,4 +1,4 @@
-import ContactForm from "./ContactForm";
+import WhatsAppButton from "./WhatsAppButton";
 
 export default function Hero() {
   return (
@@ -34,7 +34,7 @@ export default function Hero() {
         </div>
 
         <div className="animate-in fade-in slide-in-from-bottom-6 duration-700 delay-100">
-          <ContactForm />
+          <WhatsAppButton />
         </div>
       </div>
     </section>
